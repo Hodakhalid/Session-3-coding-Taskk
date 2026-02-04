@@ -1,0 +1,381 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Google Sans", sans-serif;
+}
+/*////////////////////////////NAVBAR//////////////////////////*/
+.contanier {
+    width: 90%;
+    margin: auto;
+}
+.navbar {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    position: fixed;
+    top: 0;
+    z-index: 999;
+    background-color: #fff;
+}
+.navbar img {
+    margin-left: 200px;
+    margin-top: 20px;
+    width: 40px;
+    height: 40px;
+}
+.navbar ul {
+    margin-left: 700px;
+    margin-top: 30px;
+}
+.navbar ul li {
+    display: inline-block;
+    padding-left: 50px;
+    list-style-type: none;
+}
+.navbar ul li a {
+    text-decoration: none;
+    color: rgb(133, 152, 118);
+    font-size: 20px;
+    font-weight: 900;
+}
+.navbar ul li a:hover {
+    color: rgb(51, 86, 51);
+}
+/*////////////////////////SECTION 1 //////////////////////////////*/
+#hero {
+    height: 80vh;
+    position: relative;
+    background-image: url(../images/2.jpg);
+}
+#hero::before {
+    content: " ";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    background-color: rgba(174, 168, 117, 0.652);
+}
+#hero .hero {
+    color: black;
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+}
+#hero .hero h1 {
+    margin-top: 150px;
+    margin-left: 500px;
+    font-size: 50px;
+    font-weight: 900;
+}
+#hero .hero p {
+    margin-top: 30px;
+    margin-left: 600px;
+    font-size: 20px;
+    font-weight: 900;
+}
+#hero .hero button,
+.Insurance button {
+    background-color: rgb(164, 215, 88);
+    border: solid 1px rgb(164, 215, 88);
+    margin-top: 30px;
+    padding: 10px 20px;
+}
+#hero .hero button {
+    margin-left: 700px;
+}
+#hero .hero button a,
+.Insurance button a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 900;
+}
+#hero .hero button:hover,
+.Insurance button:hover,
+.contact button:hover {
+    background-color: #fff;
+}
+#hero .hero button:hover a,
+.Insurance button:hover a,
+.contact button:hover a {
+    color: rgb(164, 215, 88);
+}
+/*////////////////////////SECTION 2 //////////////////////////////*/
+.flex {
+    margin-top: 90px;
+    display: flex;
+    justify-content: space-around;
+}
+.Insurance h2,
+.about .left h2,
+.team h2,
+.news h2,
+.testimonials h2,
+.contact h2 {
+    color: rgb(248, 167, 21);
+    font-size: 60px;
+    font-weight: 900;
+}
+.Insurance ul,
+.about .left ul {
+    list-style-type: none;
+    margin-top: 25px;
+    margin-bottom: 40px;
+}
+.Insurance ul li i {
+    font-size: 30px;
+    color: rgb(170, 198, 68);
+    margin-right: 30px;
+}
+.Insurance ul li,
+.about .left ul li {
+    color: rgb(46, 45, 45);
+    font-size: 20px;
+    margin-top: 15px;
+}
+.Insurance img {
+    width: 700px;
+    height: 400px;
+    margin-top: 80px;
+}
+.Insurance p {
+    color: rgb(46, 45, 45);
+
+}
+/*///////////////////////SECTION 3 //////////////////////////////*/
+.services {
+    width: 100%;
+    background-color: rgb(97, 121, 74);
+    color: #fff;
+    height: 400px;
+    position: relative;
+}
+.box {
+    width: 33%;
+    background-position: center;
+    background-size: cover;
+    padding-left: 70px;
+}
+.box i {
+    font-size: 50px;
+    font-weight: 900;
+    margin-bottom: 20px;
+    margin-top: 100px;
+}
+.box h2 {
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+.box p {
+    font-size: 20px;
+}
+.serv1:hover {
+    background-image: url(../images/6.jpg);
+}
+.serv2:hover {
+    background-image: url(../images/7.jpg);
+}
+.serv3:hover {
+    background-image: url(../images/5.jpg);
+}
+/*////////////////////////SECTION 4 //////////////////////////////*/
+.about .left ul li {
+    position: relative;
+    padding-left: 25px;
+}
+.about .left ul li::before {
+    content: " ";
+    width: 5px;
+    height: 5px;
+    border: 3px solid rgb(170, 198, 68);
+    position: absolute;
+    left: 0;
+    top: 6px;
+}
+.about .left h3 {
+    color: rgb(248, 167, 21);
+    font-size: 40px;
+    font-weight: 900;
+}
+.about .up,
+.about .down {
+    display: flex;
+    margin-top: 40px;
+}
+.about .up .up-right,
+.about .down .down-right {
+    margin-left: 80px;
+    border-left: solid 1px #888;
+    padding-left: 20px;
+}
+.about .up .up-right {
+    margin-left: 105px;
+}
+.about img {
+    width: 700px;
+    height: 500px;
+    margin-top: 80px;
+}
+/*////////////////////////SECTION 5//////////////////////////////*/
+.team h2,
+.news h2,
+.testimonials {
+    margin-top: 100px;
+    text-align: center;
+}
+.team .team-members .first-member,
+.team .team-members .second-member,
+.team .team-members .third-member {
+    display: flex;
+}
+.team .team-members .text {
+    margin-left: 40px;
+}
+.team .team-members h3 {
+    font-size: 15px;
+    font-weight: 900;
+
+}
+.team .team-members span,
+.testimonials span {
+    color: rgb(138, 173, 13);
+    font-size: 15px;
+    font-weight: bold;
+    display: inline-block;
+    position: relative;
+    padding-left: 30px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+.team .team-members span::before {
+    content: "";
+    width: 25px;
+    height: 3px;
+    background-color: rgb(138, 173, 13);
+    position: absolute;
+    left: 0;
+    top: 6px;
+    margin-top: 5px;
+}
+.team .team-members img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+/*////////////////////////SECTION 6//////////////////////////////*/
+.news .latest img {
+    width: 400px;
+    height: 300px;
+}
+.news .latest p {
+    color: rgb(54, 73, 34);
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+.news .latest p span {
+    border-left: solid 1px rgb(54, 73, 34);
+    margin-left: 20px;
+    padding-left: 20px;
+}
+.news .latest h3 {
+    font-size: 30px;
+    font-weight: 900;
+    color: rgb(63, 72, 93);
+    margin-bottom: 25px;
+    line-height: 30px;
+}
+.news .latest a {
+    color: rgb(138, 173, 13);
+    font-weight: bold;
+}
+/*////////////////////////SECTION 7 //////////////////////////////*/
+.testimonials img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 50px;
+}
+/*////////////////////////SECTION 8 //////////////////////////////*/
+.contact {
+    width: 100%;
+    height: 100vh;
+    margin-top: 90px;
+    background-color: rgba(245, 244, 244, 0.368);
+}
+.contact img {
+    width: 600px;
+    height: 600px;
+    margin-top: 60px;
+}
+.contact .form {
+    margin-top: 60px;
+}
+.contact form input {
+    margin-top: 30px;
+    border: solid 0.3px #cfc8c8;
+}
+.contact #name,
+.contact #last-name {
+    width: 200px;
+    padding: 10px;
+    display: inline-block
+}
+.contact #last-name {
+    margin-left: 30px;
+}
+.contact #mail {
+    display: block;
+    width: 435px;
+    padding: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.contact #name::placeholder,
+.contact #last-name::placeholder,
+.contact #mail::placeholder,
+.contact #text-area {
+    font-size: 15px;
+    color: #444444;
+}
+.contact #text-area {
+    resize: none;
+    width: 435px;
+    height: 300px;
+    padding: 15px;
+    border: solid 0.3px #cfc8c8;
+}
+.contact button {
+    display: block;
+    background-color: rgb(164, 215, 88);
+    border: solid 1px rgb(164, 215, 88);
+    margin-top: 30px;
+    padding: 10px 20px;
+}
+.contact button a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 900;
+}
+/*//////////////////////// FOOTER //////////////////////////////*/
+#footer {
+    width: 100%;
+    height: 15vh;
+    background-color: rgb(97, 121, 74);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#footer p {
+    color: #fff;
+    font-size: 20px;
+    display: flex;
+}
+#footer .copy {
+    font-size: 30px;
+    margin-right: 5px;
+}
